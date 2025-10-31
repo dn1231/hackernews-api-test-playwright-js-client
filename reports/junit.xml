@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="2.358987">
+<testsuite name="comments.spec.js" timestamp="2025-10-31T00:13:32.946Z" hostname="" tests="1" failures="0" skipped="0" time="1.273" errors="0">
+<testcase name="Comments flow › first comment of the top story (if exists) is type=comment and references the story" classname="comments.spec.js" time="1.273">
+</testcase>
+</testsuite>
+<testsuite name="edge-cases.spec.js" timestamp="2025-10-31T00:13:32.946Z" hostname="" tests="2" failures="0" skipped="0" time="1.218" errors="0">
+<testcase name="Edge cases › invalid huge item id returns null" classname="edge-cases.spec.js" time="1.157">
+</testcase>
+<testcase name="Edge cases › negative item id handled gracefully by server (may 404 or null)" classname="edge-cases.spec.js" time="0.061">
+</testcase>
+</testsuite>
+<testsuite name="items.spec.js" timestamp="2025-10-31T00:13:32.946Z" hostname="" tests="1" failures="0" skipped="0" time="1.215" errors="0">
+<testcase name="Items API › current top story has correct fields and type=story" classname="items.spec.js" time="1.215">
+</testcase>
+</testsuite>
+<testsuite name="top-stories.spec.js" timestamp="2025-10-31T00:13:32.946Z" hostname="" tests="1" failures="0" skipped="0" time="1.431" errors="0">
+<testcase name="Top Stories API › returns a non-empty list of integer IDs under 2s" classname="top-stories.spec.js" time="1.431">
+</testcase>
+</testsuite>
+</testsuites>
